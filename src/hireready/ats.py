@@ -152,7 +152,7 @@ def check_resume(doc: Document) -> AtsReport:
     for w in doc.warnings:
         add("extraction", False, "high", w, "")
     if doc.path:
-        name = doc.path.rsplit("/", 1)[-1]
+        name = re.split(r"[\\/]", doc.path)[-1]
         generic = bool(re.match(r"(?i)^(resume|cv|document|untitled|final)[\s_-]*\d*\.", name))
         add("file-name", not generic, "low",
             f"File name '{name}'." if not generic else f"Generic file name '{name}'.",
