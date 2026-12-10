@@ -32,7 +32,7 @@ def test_match_json_and_min_score(capsys):
 def test_ats_markdown_output_file(tmp_path):
     out = tmp_path / "ats.md"
     assert main(["ats", RESUME, "-f", "markdown", "-o", str(out)]) == 0
-    assert out.read_text().startswith("## ATS readability")
+    assert out.read_text(encoding="utf-8").startswith("## ATS readability")
 
 
 def test_bullets_and_skills(capsys):
