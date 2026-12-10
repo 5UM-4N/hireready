@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+.DS_Store
+# never commit real resumes
+*resume*.pdf
+*resume*.docx
+!examples/**

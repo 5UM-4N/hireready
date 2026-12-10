@@ -1,0 +1,26 @@
+Senior Backend Engineer
+
+Acme Logistics is hiring a Senior Backend Engineer to build the APIs behind our shipment tracking platform.
+
+What you'll do:
+- Design and build REST APIs and microservices in Python (FastAPI) and Go
+- Run services on AWS with Docker and Kubernetes
+- Own CI/CD pipelines in GitHub Actions
+- Work with PostgreSQL and Redis at scale
+- Collaborate with product and data teams (cross-functional)
+
+Requirements:
+- 5+ years of backend development experience
+- Strong Python and SQL
+- Experience with Docker, Kubernetes and AWS
+- Bachelor's degree in Computer Science or related field
+
+Nice to have:
+- Kafka or other event streaming
+- Terraform
+- Experience with GraphQL
+- Logistics or supply chain domain knowledge
+
+Benefits:
+- Remote-friendly, health insurance, 401(k)
+- Python conference budget
