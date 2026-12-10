@@ -1,0 +1,10 @@
+{
+  "name": "hireready",
+  "description": "Job-search skills: match your resume to a job, tailor it truthfully, fix ATS problems, rewrite bullets, write cover letters, prep interviews and track applications.",
+  "version": "0.1.0",
+  "author": { "name": "Venu Garlapati" },
+  "homepage": "https://github.com/VenuGarlapati26/hireready",
+  "repository": "https://github.com/VenuGarlapati26/hireready",
+  "license": "MIT",
+  "keywords": ["resume", "job-search", "ats", "cover-letter", "interview", "career"]
+}

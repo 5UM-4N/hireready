@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" role="img" aria-label="hireready logo">
+  <rect width="1024" height="1024" rx="200" fill="#115E59"/>
+  <rect x="250" y="170" width="450" height="660" rx="48" fill="#FAFAF7"/>
+  <rect x="320" y="300" width="300" height="34" rx="17" fill="#CBD5D2"/>
+  <rect x="320" y="390" width="360" height="34" rx="17" fill="#CBD5D2"/>
+  <rect x="320" y="480" width="250" height="34" rx="17" fill="#CBD5D2"/>
+  <rect x="320" y="570" width="200" height="34" rx="17" fill="#CBD5D2"/>
+  <circle cx="710" cy="710" r="150" fill="#FACC15"/>
+  <polyline points="630,712 690,772 800,648" fill="none" stroke="#115E59" stroke-width="44" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,12 @@
+{
+  "name": "hireready",
+  "description": "Job-search skills for Claude Code by Venu Garlapati",
+  "owner": { "name": "Venu Garlapati" },
+  "plugins": [
+    {
+      "name": "hireready",
+      "source": "./",
+      "description": "Match your resume to a job, tailor it truthfully, fix ATS problems, rewrite bullets, write cover letters, prep interviews and track applications."
+    }
+  ]
+}
