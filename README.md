@@ -147,6 +147,8 @@ Everything runs on your machine. hireready makes no network requests, collects n
 
 The easiest high-impact contribution is **adding skills to [`src/hireready/data/skills.json`](src/hireready/data/skills.json)**: one line per skill, no coding needed. New ATS checks, non-English support and more skills for the Claude Code pack are very welcome too. See [CONTRIBUTING.md](CONTRIBUTING.md) and the [`good first issue`](https://github.com/VenuGarlapati26/hireready/labels/good%20first%20issue) label.
 
+Thanks to everyone who has contributed: [@jwalith4418-Mj](https://github.com/jwalith4418-Mj).
+
 If hireready helped you land an interview, a ⭐ helps other job seekers find it.
 
 ## License

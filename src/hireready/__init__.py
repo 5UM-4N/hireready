@@ -6,7 +6,7 @@ track applications, locally.
 >>> report.score
 """
 
-__version__ = "0.1.0"
+__version__ = "0.1.1"
 
 from .ats import AtsReport, check_resume  # noqa: E402
 from .bullets import analyse_bullets  # noqa: E402
