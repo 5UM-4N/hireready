@@ -1,0 +1,11 @@
+name: Missing skill or idea
+description: A skill hireready doesn't recognise, or a feature idea.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's missing?
+      description: "For a missing skill: the name, how job posts write it, and any abbreviations."
+    validations:
+      required: true
