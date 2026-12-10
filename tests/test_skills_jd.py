@@ -37,7 +37,7 @@ def test_counts_mentions():
 
 
 def test_lexicon_is_valid():
-    raw = json.loads(resources.files("hireready").joinpath("data/skills.json").read_text())
+    raw = json.loads(resources.files("hireready").joinpath("data/skills.json").read_text(encoding="utf-8"))
     assert len(lexicon()) >= 150
     seen = {}
     for name, spec in raw["skills"].items():
