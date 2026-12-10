@@ -10,7 +10,8 @@ TODAY = date(2026, 12, 9)
 
 
 def test_match_example():
-    r = match((EX / "resume_sample.md").read_text(), (EX / "job_backend_engineer.txt").read_text(), today=TODAY)
+    r = match((EX / "resume_sample.md").read_text(encoding="utf-8"),
+              (EX / "job_backend_engineer.txt").read_text(encoding="utf-8"), today=TODAY)
     assert 20 <= r.score <= 60
     assert "Python" in r.required_found and "Kubernetes" in r.required_missing
     assert "Kafka" in r.preferred_missing

@@ -184,7 +184,18 @@ def build_parser() -> argparse.ArgumentParser:
     return p
 
 
+def _utf8_stdio() -> None:
+    """Windows consoles default to a legacy code page that can't print the
+    report's symbols (bars, check marks). Switch to UTF-8 where possible."""
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):  # pragma: no cover - non-standard streams
+            pass
+
+
 def main(argv: Optional[List[str]] = None) -> int:
+    _utf8_stdio()
     parser = build_parser()
     args = parser.parse_args(argv)
     if not getattr(args, "func", None):
