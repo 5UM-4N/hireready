@@ -1,6 +1,10 @@
 # Changelog
 
-## 0.1.0 — unreleased
+## 0.1.1 — 2026-12-10
+
+* New low-severity ATS check `plain-text-symbols`: flags graphical skill ratings (runs of ●●●○○ or ★★★☆☆) and lines that are only contact icons, which applicant tracking systems can't read. Thanks to @jwalith4418-Mj (#7, fixes #3).
+
+## 0.1.0 — 2026-12-10
 
 First release.
 
