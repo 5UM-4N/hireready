@@ -104,6 +104,16 @@ def cmd_track(args) -> int:
                   f"interview rate {s['interview_rate']}%")
             for k, v in s["by_status"].items():
                 print(f"    {k:<10} {v}")
+        elif sub == "export":
+            apps = tracker.load()
+            if args.status:
+                apps = [a for a in apps if a.status == args.status]
+            print("| Company | Role | Status | Applied | Last Update | Match Score |")
+            print("| --- | --- | --- | --- | --- | --- |")
+            for a in apps:
+                applied = a.applied_on or "—"
+                score = str(a.match_score) if a.match_score is not None else "—"
+                print(f"| {a.company} | {a.role} | {a.status} | {applied} | {a.updated_on} | {score} |")
         else:  # list
             apps = tracker.load()
             if args.status:
@@ -180,6 +190,9 @@ def build_parser() -> argparse.ArgumentParser:
     ts.add_parser("rm", help="Delete an application.").add_argument("id", type=int)
     ts.add_parser("due", help="Applications to follow up on.").add_argument("--days", type=int, default=7)
     ts.add_parser("stats", help="Response and interview rates.")
+    ex = ts.add_parser("export", help="Export applications as a Markdown table.")
+    ex.add_argument("--format", choices=["markdown"], default="markdown")
+    ex.add_argument("--status", choices=tracker.STATUSES)
     tp.set_defaults(func=cmd_track, track_cmd="list")
     return p
 
