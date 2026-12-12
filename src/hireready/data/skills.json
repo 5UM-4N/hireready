@@ -188,7 +188,7 @@
     "Fraud detection": {"category": "domain", "aliases": ["fraud prevention", "fraud analytics"]},
     "Healthcare": {"category": "domain", "aliases": ["hipaa", "ehr", "emr"]},
     "Fintech": {"category": "domain", "aliases": ["banking", "payments"]},
-    "Elixir": {"category": "language", "aliases": ["phoenix"]},
+    "Elixir": {"category": "language", "aliases": []},
     "Haskell": {"category": "language", "aliases": []},
     "Clojure": {"category": "language", "aliases": ["clojurescript"]},
     "Remix": {"category": "framework", "aliases": ["remix.run"]},
